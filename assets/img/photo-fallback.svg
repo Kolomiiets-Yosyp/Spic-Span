@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820" role="img" aria-label="Ботанічна ілюстрація">
+  <defs><linearGradient id="sand" x2="1" y2="1"><stop stop-color="#f0e7dd"/><stop offset="1" stop-color="#d6e9dd"/></linearGradient><linearGradient id="pot" x2=".8" y2="1"><stop stop-color="#879c8c"/><stop offset="1" stop-color="#456957"/></linearGradient></defs>
+  <rect width="1280" height="820" fill="url(#sand)"/>
+  <path d="M0 650Q300 580 650 640T1280 600V820H0Z" fill="#f8f4eb" opacity=".9"/>
+  <g fill="none" stroke="#4d755e" stroke-width="8" stroke-linecap="round" opacity=".72">
+    <path d="M660 610C650 470 730 330 822 192"/><path d="M660 610C644 490 520 420 433 346"/><path d="M715 403C780 415 864 383 914 318"/><path d="M646 493C589 510 520 502 461 463"/>
+  </g>
+  <g fill="#7fa98e" opacity=".78">
+    <ellipse cx="774" cy="288" rx="92" ry="35" transform="rotate(-51 774 288)"/><ellipse cx="868" cy="348" rx="79" ry="33" transform="rotate(-30 868 348)"/><ellipse cx="551" cy="415" rx="94" ry="34" transform="rotate(34 551 415)"/><ellipse cx="495" cy="490" rx="72" ry="29" transform="rotate(16 495 490)"/>
+  </g>
+  <path d="M535 590h260l-33 125H567Z" fill="url(#pot)"/>
+  <path d="M520 590h290" stroke="#244f3c" stroke-width="10" stroke-linecap="round"/>
+  <g stroke="#f8faf7" stroke-width="5" stroke-linecap="round"><path d="M250 208v52m-26-26h52m-45-19 38 38m0-38-38 38"/><path d="M1050 520v40m-20-20h40"/></g>
+  <circle cx="1021" cy="202" r="12" fill="#ffb4ac" opacity=".85"/>
+</svg>
